@@ -16,9 +16,6 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rrjmac026&layout=compact&theme=tokyonight&hide_border=true)
-![Stats](https://github-readme-stats.vercel.app/api?username=rrjmac026&show_icons=true&theme=tokyonight&hide_border=true)
-
 ### Languages and Tools:
 
 <img align="left" alt="Visual Studio Code" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
